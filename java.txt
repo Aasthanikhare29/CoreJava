@@ -1,0 +1,837 @@
+5 Aug 
+**Class--it is the collection of various methods and variables.
+       --first letter should be capital.
+**Package---is the collection of classes
+       ---without main method code does not run
+**system in syso is used to print in the system.
+system--class , out--object , println--method
+for printing system.out.println -- syso--ctrl+space
+for alignment of code -- ctrl+A--ctrl+shift+F
+camel casing--combination of words
+            --ex.AdditionOfTwoWords
+class Batch{
+variables
+methods
+}
+
+
+
+
+6 Aug
+project>pckg>class>variables
+in java line ends with ;
+dataType varName=varValue;
+ex. int age=45;    //initialization of var
+    int a;         //declaration
+** DataType
+int-only numeric values.
+float-decimal values
+string-sequence of characters "abc"
+      -it is predefined class and can also use as a datatype
+char-only one alphabet 'a'
+    -there should be atleast space in'' otherwise it will show error
+syso("price value is:"+price);
+     ----"+" is used to concate means combine
+
+
+
+
+7 Aug
+Method and Object
+
+method:---it is like a function
+       ---Methods are used to define the behavior of objects and promote code reusability.
+       ---sentence with "A()" round bracket is a method
+void add(){
+ logic
+}
+void add(){}---we can say this is method because of() and{} in front of any name
+               (here it is add)
+---first letter should be small
+void ---is return type . Method should have to give return type here it is void
+        means it returning something
+     ---void means empty
+object---we can only create object of class only
+      ---It has access of everything written in class 
+      ---object has capability to hold all data of his class
+      ---we can call methods and variables using object
+>>Object Creation Line
+   ClassName ObjectNamE=new ClassName();        //ObjectName can be anything 
+err   ex. Batch obj=new Batch();
+class Batch(){
+void add(){
+//logic here
+}
+Batch batch=new Batch();     //object creation line
+batch.add();      //method calling line
+}
+
+
+
+8 Aug
+Method return type and parameters
+Parameter---Parameters are declared in the method or constructor signature, inside parentheses.
+         ---we can pass more than one type of parameter
+---if we are passing any type of variable inside a method then we can say that is parameterized method
+---while calling parameterized method then make sure:
+>>The sequence of given parameters
+>>The type (datatype) of parameters
+>>Number of parameters
+void add(int a,int g){    //a=10,g=20 add() is parameterize
+int result=a+g;
+sop(result)
+}
+obj.add(10,20);   //here method call with same type,sequence and number of parameter
+
+int return type---there is need to write return statement at the end of the method.
+               ---return statement must be at end the line of given method     
+
+11 Aug
+
+
+
+Operators : it is like a symbol when there is need to do operations on operand(a,b)
+**Arithmetic Operators (+,-,/,*)
+ex. c=a+b
+**Assignment Operators (+=,-=,/=,*=)
+ex. a+=b >>>> a=a+b , a*=b >>>>a=a*b
+**Logical Operators(&&,||)
+---must have to give 2 conditions
+&&---both condtions should be true
+ex.(2<5)&&(4>8)  //true && false >>> then reusult will be false
+||--if any condition is true then will get true
+ex.(2<5)&&(4>8)  //true||false >>> then result will be true
+**Relational Operators(>,<,>=,<=) 
+(6>=3) >>> 6>3||6=3z
+**Equality Operators
+**Ternary Operators 
+**Unary Operators (increment , decrement)
+**Bitwise Operators 
+
+
+for comment: select the lines and ctrl+shift+/
+
+
+
+14 Aug
+task : if no is odd or even 
+25%6
+for scanner
+int:obj.nextInt();
+char:obj.next.charAt(0);
+string:obj.next();
+
+
+
+"18 Aug
+Debugging : testing our own code
+          --if the written code is not showing expected output then testing it is debugging
+          --debugger can't be used on class or main method
+
+
+
+19 Aug
+Conditional Statements:there should not be semi-colon for condition
+
+---if else
+if(condition){
+ //logic
+}else{
+ //logic
+}
+
+---nested if else
+if(condition){
+ //logic
+if(){
+}
+else{
+}
+}else{
+ //logic
+if(){
+}
+else{
+}
+}
+
+---else if else
+if(condition){
+ //logic
+}else if(condition){
+ //logic
+}else if(condition){
+ //logic
+}else{
+ //logic
+}
+
+---for loop
+---do while
+---while
+---switch case
+
+20 Aug
+--for()--have to write 3 statements and seperated with;
+       --for(assignment;conditionalstate;increment/decrement)
+ ex.for(int i=1;i<=5;i++){
+     sop(i);    //i=1,2,3,4,5
+     }
+
+
+
+21 Aug
+
+---while
+syntax:-initialization
+        while(condition){
+        sop
+        increment/decrement
+        }
+---if we have to remove no from right side then we have to divide"/" it by 10.
+
+---do-while--first it will execute then check the condition
+
+
+
+22 Aug
+---switch case--one condition multiple options
+              --the type of expression we are giving the same type must be for case
+
+
+
+local variable---whose access is limited till only a particular method.
+global/class level variable---whose access is not limited
+
+
+
+
+25 Aug
+
+OOPS Concept
+
+**In java the first super class is object
+Inheritance---if we want to resuse functionality of existing class in another class by
+              adding some extra functionality.
+
+---parent class/super class-has less data
+---child class/sub class-has more data comparatively
+
+extends:-used to connect classes of same types.
+         class extends class
+         interface extends interface
+implements:-
+           class implents interface
+Types:-
+--Single inheritance
+Class A{}
+Class B extends Class A{}
+
+--Multilevel inheritance
+Class A{}
+Class B extends Class A{}
+Class C extends Class B{}
+
+--Hybrid inheritance-not allowed in java in case of clasases
+
+--Cyclic inheritance-not allowed in java
+
+--Hierarchical inheritance
+Class A{}
+Class B extends Class A{}
+Class C extends Class A{}
+
+--Multiple inheritance-In case of classes it is not allowed in java,but in case of 
+                       interface it is allowed in java
+
+Class A extends B-m1(),C-m1()--not allowed
+
+A a=new A();
+a.m1();       //because of this type of confusion not allowed in java
+
+
+Polymorphism
+Abstraction---interface
+Encapsulation
+
+
+
+
+28 Aug
+
+
+Polymorphism---
+**Method overloading/compile time polymorphism-static polymorphism
+--same method name trying to use multiple times within same class
+>>method name should be same
+--but for overloading we have to follow some rules:
+1.Number of parameter must be different
+2.Type of parameter must be different
+3.Sequence of parameter must be different
+class A{
+m1(int a){}
+m1(String b){}
+m1(int b , String n){}
+}
+
+
+**Method overriding/Runtime polymorphism-dynamic polmorphism
+---if we want to use one class method to another class as it is(without changing anything with
+   that method)
+---without changing anything>return type,parameters,method name
+ 
+Dynamic dispatch-everything of parent class but the method same in both class sub class
+                 method will execute.
+                -we can not assign child class to parent class.
+
+parentClass objectName=new subClass();
+
+
+
+02 Sep
+
+
+**object is also known as instance
+Abstraction and Interface
+
+>>Abstraction
+--abstract is a keyword
+--abstract can be methods or classes
+--abstract method means we cannot implement that method we have to just declare that
+  method(ends with ; without {}) 
+  ex.abstract void m1();
+--if we have multiple methods in a single class and out of them 1 method as a abstract
+  then we should have to make class as a abstract.
+  ex. 
+  abstract class Example{
+  void m1(){}
+  void m2(){}
+  abstract void m3();
+  }
+
+  class AnotherCls extends Example{
+  void m3(){}
+  }
+
+
+
+>>Interface
+--Blueprint of a class but we cannot create object of interface
+--variables are by default - public static final
+--methods are by default - public abstract
+--using implements keyword we can use interfaces with classes
+
+
+
+
+03 Sep
+Encapsulation
+
+private
+--wherever we make variables private and used getter-setter it is encapsulation
+--we cannot access private member outside the class
+--we have to create getter and setter
+--have to use get() and set() but make sure access specifier must be public
+
+
+
+04 Sep
+
+Packages , Access specifier
+
+Packages
+					
+--collection of classes and interfaces.
+--in the form of folders. 
+--Types:
+>>built-in package/pre-defined package
+>>user defined package
+--Keywords
+>>package--user defined package
+  syntax:package packageName;
+>>import--to use pre defined package
+  syntax:import packageName.className;
+
+
+Access specifier--can be used on methods,variables,class
+
+public 
+--we can use anywhere in any package or any class
+
+private
+--limited access
+--within a class we can use 
+--while encapsulation
+
+protected
+--we can access protected member to sub-class of other package and in the same package
+
+default
+--if there is not any access specifier given then it is default
+--default can be used within a same package and sub-class
+
+
+08 Sep
+
+Constructor
+--it is like a method but method name must be same as class name and with no return type
+--once constructor is called the object will created
+--implicit means automatically 
+--explicit means manually need to write constructor inside the class
+--default constructor will call automatically/implicitly while creating an object
+--default constructor no need to write inside a class
+--we can perform constructor overloading        
+--we can not perform constructor overriding because we can not call same 
+  Constructor in other class
+--if we create/called Parameterized constructor then perference will goes to 
+  Parameterized constructor only default constructor will not called
+--types of constructor
+>>Default constructor : no parameters
+>>Parameterized constructor : with parameters
+ex
+class Batch{
+void m1(){
+
+}
+Batch(int a){}   //Parameterized constructor
+}
+Batch obj=new Batch();
+
+
+
+11 Sep
+
+static Keyword
+--static can be block, methods and variables
+
+ex.static int a=10;
+   static void m1(){}
+
+--if we created static method and variables then no need to create object of class if we want to call members.
+  By using class only we can call static members
+
+ex.class Batch{
+void m2(){
+}
+static void m1(){
+}
+static{
+}    //static block
+main(){
+Batch.m1();
+}
+}
+--static method can access only static members
+--static methods can be override--
+--non static method allow both static and non static members
+--static methods can call using both class name and object creation
+--always memory will allocate first to static members
+--one copy storage : single value.
+
+variables
+local variables : witihn a block
+instance/class level variables : within a class
+static variables : within a block
+
+
+
+12 Sep
+
+Final keyword
+--final can be class,method and variable
+--final class : we cannot inherit /extend that class
+--final method : wr cannot override
+--final variable : we cannot reassign (change) value of that variable.
+                 : we use final variable when the value of variable does not
+                   change throughout the application
+                 : varName is written in capital letters 
+                 ex.AGE
+--constructor is not allowed to be declared as final
+--can a final class have a constructor : yes
+--variable name must be in capital case
+
+
+16 Sep
+
+String
+
+--String is a predefined class in java so we can say it works like an object.
+  And we can use  
+--immutable(cannot change the original value of original string)
+--if we want to change the value of original string then we need to store that 
+  new string in a new string variable
+--java.lang package
+--if we want to check the size of the string we have length() method
+  ex. String str="shj";
+      str.length();   //3
+--Index : starting index(s)=0 & last index(j)=length-1
+--Methods of String
+  length() : length of string
+  concat() : joins two strings
+  replace() : replace a character
+  indexOf() 
+  trim() : removing space at start and end
+  CharAt()
+  
+
+Interview Question 
+--diff betwn StringBuffer/StringBuilder/String
+--reverse string
+
+
+StringBuffer/StringBuilder
+--mutable(change the original value of original string)
+
+19 Sep
+
+Array
+1D 2D
+--similar type of data
+--fixed size
+--int a[]={2,4,3,6}
+--int a[0]=2;
+--int a[1]=5;
+--int a[2]=3;
+--how to find array length=length property
+--how to find string length=length method
+--there is a fixed size once defined cannot be changed
+
+
+22 Sep
+
+Two Dimensional Array
+int a[][]={{2,4},{1,5,7},{8,9}}
+
+
+24 Sep
+
+Iterator
+--it is an interface
+--Iterator() -- method of arraylist
+--it has two method--hasNext()  : checks if elements is there
+                   --next() : prints the data
+
+Collection
+--it is an interface
+--java.util package
+
+**List
+--it is an interfacec
+--duplicate elements allowed
+--null values are allowed
+--length of list : size() method
+ 
+>>ArrayList
+--it is a class
+--duplicate elements allowed
+--null values are allowed
+--length of list : size() method
+--we can grow and shrink the size of arraylist any time
+--we can fetch elements using get()
+--we can add elements using add()
+--ordered manner
+
+>>LinkedList
+
+**Set
+--it is an interface
+--duplicates not allowed
+--null not allowed
+--ordered manner
+
+>>HashSet
+--it is a class
+--duplicates not allowed
+--ordered manner
+
+>>TreeSet
+--it is a class
+--Null values not allowed
+--duplicates not allowed
+--unordered manner
+ 
+**Map
+
+>>HashMap
+--it is an interface
+--data stores in form of (key-value)pair data
+--key should be unique
+--we can add elements using put()
+--keyset()-it will store keys only and using get() we can fetch the corresponding values
+--values()-it will store complete values from given hashset
+--entryset()-it will store keys and values both and will use getkey() to fetch keys 
+  and getvalues()to fetch values
+--if there is duplicate key then it will store the latest value
+--null key allowed
+--null values allowed
+--unordered manner
+
+
+Collections
+--it is class
+
+
+
+
+30 Sep
+
+
+super,this
+--super:
+--it refers to super class object
+--super : variable,method,constructor
+   super.var;
+   super.method();
+   super();
+--it should be 1st line of constructor
+
+
+--this:
+--we refer to current cls object.
+--var,method,constructor
+this.var
+this.method()
+this()
+--using this we can differ global and local var
+
+
+01 Oct
+
+Multithreading
+--it is achived -by extending thread class
+                -by implementing runnable interface
+--run(){}-to write a logic
+--start()-to execute a logic
+--main is one of thread
+--Thread.sleep();-used to delay the execution
+
+
+
+
+02 Oct
+
+File IO
+
+--FileInputStream-if we want to read the data-read()--in form of char
+--FileOutputStream-if we want to write the data-write()--in form of byte
+--File
+
+
+06 Oct
+
+Object(C)>Throwable(I)>Exception(I),Error(I)
+
+Exception(I)>Unchecked exception(C) and Checked exception(C)
+Unchecked exception>
+--it will occur due to programmers mistake
+--it can solve by correcting in code only
+--run time exception
+--here no need to handle exception using try-catch block or throw or throws
+
+Checked exception>
+--it cannot solve by correcting in code only
+--it will not occur due to programmers mistake
+--have to handle exception using try-catch block or throw or throws
+--compile time exception
+
+Exceptions:     
+--NullPointerException
+--ArrayIndexOutOfBoundException
+--InterruptedException
+--FileNotFoundException
+--IOException
+
+Try_Catch
+--one try should follow atleat one catch
+
+try{
+//code
+}catch(exceptionName){
+}catch(exceptionName){
+}catch(exceptionName){
+}
+
+try{
+try{
+}catch(){
+}catch(){
+}try{
+}catch(){
+try{
+}catch(){
+}
+
+}
+
+
+
+09 Oct
+
+--create databse Database_name;
+--use database_name;
+--create table table_name;
+--select *from table_name;
+--SELECT SUM(salary) AS total_salary FROM employee;
+--while inserting data check
+  sequence of columns
+  no of columns
+  data type of columns
+  syntax:insert into account values(1003,'yhgh','current');
+--aggregate functions
+>>min()
+>>max()
+>>sum()
+>>avg()
+
+10 Oct
+
+--where : used to fetch data in rows
+--primary key: no duplicates
+>>syntax:create table account(accId int,accHolderName varchar(20),accType varchar(20),primary key(accId));
+--like:%
+>>syntax: select *from account where accType like's%';  //means starting from letter s
+>>syntax:select *from account where accType like'%nt'; //means ends with nt
+--group by:divide table in form of columns ,fetch unique data ,if you want to use aggregate functions then we use group by
+>>syntax:select accType from account group by accType;
+>>synatx: select empBranch ,sum(empTotal)from bank group by empBranch; //to find sum of particular branch
+--having:used to fetch data in group 
+>>syntax: select empBranch ,sum(empTotal)from bank group by empBranch having sum(empTotal)>70000;
+--order by:Ascending,Descending
+>>syntax:select *from account order by accHolderName desc;
+--distinct:fetch unique data,aggregate function is not allowed
+synatx>>select distinct accType from account;
+--count(*):used to fetch no of data from table
+>>syntax:select empBranch , count(*) from bank group by empBranch;
+--you want to insert multiple data in single data at a time
+  synatx:insert into account(accId,accHolderName,accType)
+         values(1004,'fghgh','saving'),(1005,'fyjsh','current');
+
+
+
+
+14 Oct
+
+>>Joins:if we want to fetch data from multiple tables
+Inner joins/ self joins
+--will fetch only matching records or data
+--syntax:
+  select shopName , shopLocation ,productName from shop , products where shop.shopId=products.shopId;
+  select s.shopId,shopName , shopLocation ,productName from shop s, products p where s.shopId=p.shopId;
+
+Outer joins
+>>left Outer joins
+--matching data + remaining data from left side table
+--syntax:
+   select s.shopId,shopName , shopLocation ,productName from shop s left outer join products p on s.shopId=p.shopId;
+>>right Outer joins
+--matching data + remaining data from right side table
+--syntax:
+  select p.shopId,shopName , shopLocation ,productName from shop s right outer join products p on s.shopId=p.shopId;
+
+
+
+15 Oct
+
+Update and alter
+
+create>insert>select>delete,drop>update>alter
+
+where clause--condition
+primary key
+as--temporary rename
+
+--update
+>>synatx: update table_name set column_name=value where condition;
+          update account set accHolderName='java' where accId=1006;
+
+--alter
+//column add
+>>synatx:alter table account add column accBranch varchar(20);
+//datatype change/modify
+>>syntax: alter table account modify accBranch int;
+//primaryKey column add
+>>syntax: alter table bank add primary key(empId);
+//drop
+>>syntax: alter table bankAccount drop accAddress;
+//change column name
+>>syntax:alter table account change accBranch accAddress varchar(20);
+//rename table name
+>>syntax: alter table account rename to bankAccount;
+
+--delete
+//to delete single row 
+>>syntax:delete from bankAccount where accId=1003;
+//to delete entire table data
+>>syntax:select *from bankAccount;
+
+
+
+17 Oct 
+
+JDBC
+--java database coonectivity
+--java.sql package
+Back end(java)+DB(MySql)
+jar--collection of classes
+   --MySql_connector_java.jar
+>>steps
+--connection
+--statement
+--resultSet
+>>methods
+--executeQuery()
+--executeUpdate()
+
+
+27 Oct
+
+--createStatement
+--preparedStatement
+--placeholder means ?
+  value is passed using set()
+
+
+28 Oct
+
+
+Repository :
+--local Repository :personal
+--central Repository :public
+--remote Repository :can be access by team members
+
+Maven
+--build management tool
+
+
+
+29 Oct
+GitHub
+--version control
+
+commands
+>>git init
+--It initializes a new Git repository in your project folder 
+  — that is, it tells Git to start tracking changes to the files in that folder.
+1️ git init--Create an empty Git repository
+2 git add batchn18--Stage files/folder to be tracked
+3 git commit -m "Initial commit"--Save the snapshot (commit)
+4 git remote add origin <repo_url>--Link to GitHub repository
+5️ git push -u origin main--Upload to GitHub
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
