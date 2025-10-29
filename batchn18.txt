@@ -1,0 +1,15 @@
+5 Aug 
+**Class--it is the collection of various methods and variables.
+       --first letter should be capital.
+**Package---is the collection of classes
+       ---without main method code does not run
+**system in syso is used to print in the system.
+system--class , out--object , println--method
+for printing system.out.println -- syso--ctrl+space
+for alignment of code -- ctrl+A--ctrl+shift+F
+camel casing--combination of words
+            --ex.AdditionOfTwoWords
+class Batch{
+variables
+methods
+}
