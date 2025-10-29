@@ -13,3 +13,21 @@ class Batch{
 variables
 methods
 }
+
+8 Aug
+Method return type and parameters
+Parameter---Parameters are declared in the method or constructor signature, inside parentheses.
+         ---we can pass more than one type of parameter
+---if we are passing any type of variable inside a method then we can say that is parameterized method
+---while calling parameterized method then make sure:
+>>The sequence of given parameters
+>>The type (datatype) of parameters
+>>Number of parameters
+void add(int a,int g){    //a=10,g=20 add() is parameterize
+int result=a+g;
+sop(result)
+}
+obj.add(10,20);   //here method call with same type,sequence and number of parameter
+
+int return type---there is need to write return statement at the end of the method.
+               ---return statement must be at end the line of given method 
